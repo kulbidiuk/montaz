@@ -1,179 +1,397 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f7f2">
-  <meta name="description" content="Парковка в центре Карловых Вар за 20 € в сутки. Гараж и уличное место в 5 минутах пешком от источников и центральных отелей. Бронирование в WhatsApp.">
-  <title>Парковка в центре Карловых Вар | Spa travel Czech</title>
-  <link rel="icon" href="assets/parking.png" type="image/png">
-  <link rel="stylesheet" href="styles.css">
-  <script src="languages.js" defer></script>
-  <script src="booking.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Парковка в Карловых Варах</title>
+<meta name="claude:search" content="Мини-сайт парковки в центре Карловых Вар: гараж и место на улице за 20 € в сутки. Посетитель выбирает место и даты, видит цену и отправляет заявку в WhatsApp. Ярко-синяя шапка с рисованной набережной из пастельных домов, красной машиной и знаком P. Лендинг, страница бронирования парковки.">
+<meta name="description" content="Парковка в центре Карловых Вар за 20 € в сутки. Гараж и место на улице в 5 минутах пешком от источников. Бронь через WhatsApp.">
+<meta name="theme-color" content="#1d5fd0">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Парковка в центре Карловых Вар · 20 € в сутки">
+<meta property="og:description" content="Гараж и место на улице в 5 минутах от источников. Бронь через WhatsApp.">
+<meta property="og:image" content="https://kulbidiuk.github.io/montaz/parking/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d5fd0'/%3E%3Ctext x='32' y='47' font-family='Arial' font-weight='900' font-size='42' fill='white' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Unbounded:wght@600;800&display=swap">
+<style>
+/* VOICE  everyday, friendly and quick: a guest decides and books in a minute
+   IDEA   the blue Czech parking sign "P" set on the Karlovy Vary riverside
+   PICTURE a drawn embankment: pastel spa houses, wooded hills, the Teplá, a red car at a P sign
+   COLOUR parking-sign cobalt band, white ground, pastel facades, tomato for the one action
+   TYPE   Unbounded (sign lettering) + Manrope
+   LAYOUT laptop: title left, price and button right, scene full-bleed under; phone: title, price, button, scene */
+:root{--bg:#fff;--ink:#0f1b33;--mute:#4a5873;--line:#dbe3f1;--tint:#eef4ff;--card:#fff;--band:#1d5fd0;--band-mute:#dce7ff;--accent:#ff6a3d;--accent-h:#ff8459;--accent-ink:#1a0d06;--pink:#fde8e3;--pink-line:#f2bbb0;--hill1:#4a84e6;--hill2:#2c66cc;--tree:#1d6a63;--road:#34405b;--stone:#efe7d6;--w1:#3b8ae6;--w2:#1a55b6;--win:#5577b0;--win2:#6f8fc4;--glass:#d4e6ff;--sign:#1d5fd0;--roof:#b4553f;--slate:#46526d;--dome:#5fae95;--f0:#f6c9c1;--f1:#f7e4a6;--f2:#cfe7d9;--f3:#fbf6ec;--f4:#dcd4f2;--f5:#f5bea5;--f6:#f9d6e3;--f7:#e3efc9;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0a1120;--ink:#e8eefb;--mute:#a9b6cf;--line:#22304d;--tint:#101a30;--card:#111c33;--band:#0e2a63;--band-mute:#c3d3f2;--pink:#341d25;--pink-line:#6a3440;--hill1:#163675;--hill2:#122f66;--tree:#0f3d38;--road:#151c2c;--stone:#4a4945;--w1:#163f80;--w2:#0a2350;--win:#2a3a5e;--win2:#ffd36b;--glass:#9fb6dc;--sign:#2d6be0;--roof:#6e3326;--slate:#2b3347;--dome:#2f6b5c;--f0:#7a5056;--f1:#7a6a45;--f2:#4d6a5e;--f3:#6b6a66;--f4:#5c5677;--f5:#7a5444;--f6:#7a5568;--f7:#5f6b48;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0a1120;--ink:#e8eefb;--mute:#a9b6cf;--line:#22304d;--tint:#101a30;--card:#111c33;--band:#0e2a63;--band-mute:#c3d3f2;--pink:#341d25;--pink-line:#6a3440;--hill1:#163675;--hill2:#122f66;--tree:#0f3d38;--road:#151c2c;--stone:#4a4945;--w1:#163f80;--w2:#0a2350;--win:#2a3a5e;--win2:#ffd36b;--glass:#9fb6dc;--sign:#2d6be0;--roof:#6e3326;--slate:#2b3347;--dome:#2f6b5c;--f0:#7a5056;--f1:#7a6a45;--f2:#4d6a5e;--f3:#6b6a66;--f4:#5c5677;--f5:#7a5444;--f6:#7a5568;--f7:#5f6b48;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,dl,dd,figure{margin:0}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{width:100%;max-width:1180px;margin-inline:auto;padding-inline:max(16px,4vw,env(safe-area-inset-left,0px))}
+.band{padding-block:clamp(40px,6vw,80px)}
+.disp{font-family:Unbounded,Manrope,sans-serif;letter-spacing:-.02em}
+h2{font:600 clamp(26px,3.6vw,40px)/1.1 Unbounded,Manrope,sans-serif;letter-spacing:-.02em;text-wrap:balance}
+.nw{white-space:nowrap}
+.hero{background:var(--band);color:#fff}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding-block:14px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;text-decoration:none;margin-inline-end:auto}
+.logo i{display:grid;place-items:center;width:38px;height:38px;border:3px solid #fff;border-radius:9px;font:800 20px/1 Unbounded,sans-serif;font-style:normal;background:var(--sign)}
+.nav{display:none;gap:22px;margin-inline-end:12px}
+.nav a{color:var(--band-mute);font-weight:700;text-decoration:none;padding-block:10px}
+.nav a:hover{color:#fff;text-decoration:underline}
+.lang{display:flex;gap:2px;padding:3px;border-radius:12px;background:rgb(255 255 255/.14)}
+.lang button{min-width:44px;min-height:40px;border:0;border-radius:9px;background:transparent;color:#fff;font:800 14px Manrope,sans-serif;cursor:pointer}
+.lang button[aria-pressed=true]{background:#fff;color:var(--band)}
+.hero-in{display:grid;gap:22px;padding-block:clamp(18px,4vw,44px) clamp(20px,3vw,32px)}
+.hero h1{font:800 clamp(31px,5.1vw,58px)/1.05 Unbounded,Manrope,sans-serif;letter-spacing:-.03em;text-wrap:balance}
+.lead{margin-top:14px;max-width:46ch;color:var(--band-mute);font-size:clamp(16px,1.5vw,18px)}
+.offer{display:grid;gap:12px;align-content:end}
+.price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.price b{font:800 clamp(56px,8vw,92px)/.95 Unbounded,sans-serif;letter-spacing:-.04em;white-space:nowrap}
+.price span{font-weight:700;font-size:18px;color:var(--band-mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:12px 24px;border:0;border-radius:14px;background:var(--accent);color:var(--accent-ink);font:800 18px/1.2 Manrope,sans-serif;text-decoration:none;text-align:center;cursor:pointer;transition:background .15s}
+.btn:hover{background:var(--accent-h)}
+.btn svg{width:22px;height:22px;flex:none}
+.wa{color:var(--band-mute);font-weight:600;font-size:15px}
+.wa b{color:#fff;white-space:nowrap}
+#scene{display:block;width:100%;height:clamp(190px,25vw,330px)}
+#scene .h1{fill:var(--hill1)}#scene .h2{fill:var(--hill2)}#scene .tr{fill:var(--tree)}#scene .tl{fill:#fff;opacity:.13}
+#scene .sh{fill:#0b1a3a;opacity:.1}#scene .lt{fill:#fff;opacity:.45}
+#scene .rf{fill:var(--roof)}#scene .rs{fill:var(--slate)}#scene .dm{fill:var(--dome)}
+#scene .w{fill:var(--win)}#scene .w2{fill:var(--win2)}
+#scene .rd{fill:var(--road)}#scene .ln{stroke:#fff;stroke-opacity:.45;stroke-width:3;stroke-dasharray:22 18}#scene .st{fill:var(--stone)}
+#scene .rip line{stroke:#fff;stroke-opacity:.35;stroke-width:2.5;stroke-linecap:round}
+#scene .b{fill:var(--accent)}#scene .g{fill:var(--glass)}#scene .k{fill:#151b2b}#scene .hb{fill:#d5ddeb}#scene .hl{fill:#ffe9a8}
+#scene .sg{fill:var(--sign);stroke:#fff;stroke-width:4}#scene .sgt{fill:#fff;font:800 30px Unbounded,sans-serif}#scene .pst{fill:#9aa7bd}#scene .shd{fill:#000;opacity:.25}
+#scene .f0{fill:var(--f0)}#scene .f1{fill:var(--f1)}#scene .f2{fill:var(--f2)}#scene .f3{fill:var(--f3)}#scene .f4{fill:var(--f4)}#scene .f5{fill:var(--f5)}#scene .f6{fill:var(--f6)}#scene .f7{fill:var(--f7)}
+.rip{animation:drift 7s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translateX(-36px)}}
+.cards{display:grid;gap:16px;margin-top:24px}
+.card{display:flex;flex-direction:column;gap:6px;padding:clamp(18px,2.6vw,28px);border:1px solid var(--line);border-radius:20px;background:var(--card)}
+.ch{display:flex;align-items:center;gap:10px;color:var(--band);font-weight:800}
+:root[data-theme=dark] .ch{color:#8fb4ff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .ch{color:#8fb4ff}}
+.ch svg{width:30px;height:30px;flex:none}
+.cap{margin-inline-start:auto;padding:4px 12px;border-radius:99px;background:var(--tint);color:var(--ink);font-size:14px;white-space:nowrap}
+.addr{margin-top:6px;font:600 clamp(20px,2.3vw,26px)/1.2 Unbounded,Manrope,sans-serif;letter-spacing:-.02em}
+.map{display:inline-flex;align-items:center;gap:6px;width:fit-content;min-height:44px;font-weight:700;color:var(--band)}
+:root[data-theme=dark] .map{color:#8fb4ff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .map{color:#8fb4ff}}
+.steps{display:grid;gap:12px;padding-top:14px;border-top:1px solid var(--line)}
+.steps dt{font-weight:800}
+.steps dd{color:var(--mute)}
+.tint{background:var(--tint)}
+.bk{display:grid;gap:24px;align-items:start}
+.bk-l>p{margin-top:10px;max-width:52ch;color:var(--mute)}
+form{display:grid;gap:16px;margin-top:22px}
+fieldset{margin:0;padding:0;border:0}
+legend,.f>span{display:block;margin-bottom:6px;font-weight:800;font-size:15px}
+.f small,legend small{font-weight:600;color:var(--mute);font-size:14px;margin-inline-start:6px;white-space:nowrap}
+.seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.opt{position:relative;display:block;cursor:pointer}
+.opt input{position:absolute;opacity:0;inset:0}
+.opt span{display:grid;gap:2px;height:100%;padding:12px 14px;border:2px solid var(--line);border-radius:14px;background:var(--card)}
+.opt b{font-size:17px}
+.opt small{color:var(--mute);font-size:13px;line-height:1.35}
+.opt input:checked+span{border-color:var(--band);box-shadow:inset 0 0 0 1px var(--band)}
+:root[data-theme=dark] .opt input:checked+span{border-color:#8fb4ff;box-shadow:inset 0 0 0 1px #8fb4ff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .opt input:checked+span{border-color:#8fb4ff;box-shadow:inset 0 0 0 1px #8fb4ff}}
+.opt input:focus-visible+span{outline:3px solid var(--accent);outline-offset:2px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.f input{display:block;width:100%;min-height:50px;padding:10px 12px;border:1.5px solid #9fb0cc;border-radius:12px;background:var(--card);color:var(--ink);font:600 16px Manrope,sans-serif}
+.f input[aria-invalid=true]{border-color:#d63b1f;box-shadow:0 0 0 1px #d63b1f}
+.sum{display:grid;gap:8px;padding:clamp(20px,2.6vw,30px);border-radius:20px;background:var(--band);color:#fff}
+.sum-h{font-weight:700;color:var(--band-mute)}
+.total{font:800 clamp(52px,6vw,76px)/1 Unbounded,sans-serif;letter-spacing:-.04em;white-space:nowrap}
+.calc{font-weight:700;font-size:18px}
+.sum-spot{color:var(--band-mute);padding-bottom:8px}
+.err{padding:10px 12px;border-radius:10px;background:#fff;color:#a3260f;font-weight:700}
+.sum .btn{width:100%;margin-top:4px}
+.hint{color:var(--band-mute);font-size:14px}
+.rl{display:grid;gap:28px;align-items:start}
+.times{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:24px;border-block:1px solid var(--line)}
+.times div{display:flex;flex-direction:column;justify-content:space-between;gap:4px;padding:16px 0}
+.times div+div{padding-inline-start:18px;border-inline-start:1px solid var(--line)}
+.times dt{color:var(--mute);font-weight:700;font-size:15px}
+.times dd{font:800 clamp(34px,4.6vw,48px)/1.1 Unbounded,sans-serif;letter-spacing:-.03em;white-space:nowrap}
+.times dd small{font:700 16px Manrope,sans-serif;letter-spacing:0;margin-inline-end:6px;color:var(--mute)}
+.rules{display:grid;gap:12px;margin:0;padding-inline-start:22px;font-size:17px}
+.rules li::marker{color:var(--accent)}
+.pen{display:grid;gap:4px;margin-top:20px;padding:16px 18px;border:1px solid var(--pink-line);border-radius:14px;background:var(--pink)}
+.foot{background:var(--band);color:#fff}
+.foot .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:16px 32px;padding-block:28px}
+.foot a{font-weight:700}
+.foot .wa2{display:flex;flex-direction:column}
+.foot .wa2 span{color:var(--band-mute);font-size:14px}
+@media (min-width:640px){.nav{display:flex}}
+@media (min-width:720px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:860px){.hero-in{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:end;gap:48px}.bk{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px}.sum{position:sticky;top:16px}.rl{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:56px}.offer .btn{width:fit-content}}
+@media (max-width:859px){.offer .btn{width:100%}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rip{animation:none}.btn{transition:none}}
+</style>
 </head>
 <body>
-  <a class="skip-link" href="#main" data-copy="skip">К содержанию</a>
-  <header class="topbar wrap">
-    <a class="brand" href="#main">
-      <span class="brand-sign" aria-hidden="true">P</span>
-      <span lang="en">Spa travel Czech</span>
-    </a>
-    <nav class="site-nav" aria-label="Разделы сайта" data-label="navigation">
-      <a href="#locations" data-copy="locations">Где припарковаться</a>
-      <a href="#rules" data-copy="rules">Правила</a>
-    </nav>
-    <div class="language-picker" role="group" aria-label="Язык страницы" data-label="language" hidden>
-      <button type="button" data-language="ru" lang="ru" aria-label="Русский" aria-pressed="true">RU</button>
-      <button type="button" data-language="cs" lang="cs" aria-label="Čeština" aria-pressed="false">CZ</button>
-      <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+<header class="hero">
+  <div class="wrap top">
+    <a class="logo" href="#"><i aria-hidden="true">P</i><span lang="en">Spa travel Czech</span></a>
+    <nav class="nav" aria-label="Разделы"><a href="#places" data-t="nPlaces">Места</a><a href="#book" data-t="nBook">Бронь</a><a href="#rules" data-t="nRules">Правила</a></nav>
+    <div class="lang" role="group" aria-label="Язык / Jazyk / Language">
+      <button type="button" data-l="ru" lang="ru" aria-pressed="true">RU</button><button type="button" data-l="cs" lang="cs" aria-pressed="false">CZ</button><button type="button" data-l="en" lang="en" aria-pressed="false">EN</button>
     </div>
-  </header>
+  </div>
+  <div class="wrap hero-in">
+    <div>
+      <h1 data-t="h1">Парковка в центре Карловых Вар</h1>
+      <p class="lead" data-t="lead">В 5 минутах пешком от источников и отелей центра. Гараж и место на улице, всего 3 места.</p>
+    </div>
+    <div class="offer">
+      <p class="price"><b id="price">20 €</b><span data-t="per">в сутки</span></p>
+      <a class="btn" href="#book"><span data-t="cta">Забронировать</span></a>
+      <a class="wa" data-wa href="https://wa.me/420777795066"><span data-t="orWrite">или напишите в WhatsApp</span> <b>+420 777 795 066</b></a>
+    </div>
+  </div>
+  <svg id="scene" viewBox="0 0 1600 380" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+</header>
 
-  <main id="main" class="wrap" tabindex="-1">
-    <section class="hero" aria-labelledby="page-title">
-      <div class="hero-content">
-        <h1 id="page-title"><span data-copy="titleLead">Парковка в центре</span> <span class="hero-city" data-copy="titleCity">Карловых Вар</span></h1>
-        <p class="hero-intro" data-copy="intro">В 5 минутах пешком от источников и отелей в центре.</p>
-        <div class="hero-offer">
-          <p class="price"><strong data-copy="price">20&nbsp;€</strong> <span data-copy="day">в сутки</span></p>
-          <p class="availability" data-copy="availability">Мест мало, бронируйте заранее.</p>
-        </div>
-        <a class="book-button" href="https://wa.me/420777795066" id="hero-booking">
-          <span class="icon icon-chat" aria-hidden="true"></span><span data-copy="reserve">Забронировать</span>
-        </a>
-      </div>
-      <figure class="hero-photo">
-        <img src="assets/karlovy-vary.webp" srcset="assets/karlovy-vary-640.webp 640w, assets/karlovy-vary.webp 1280w" sizes="(min-width: 76rem) 560px, (min-width: 52rem) 46vw, 95vw" width="1280" height="856" fetchpriority="high" alt="Исторические здания вдоль реки Теплы в Карловых Варах" data-alt="photoAlt">
-        <figcaption class="photo-caption" lang="cs"><span class="icon icon-pin" aria-hidden="true"></span>Karlovy Vary, Česko</figcaption>
-      </figure>
-    </section>
-
-    <section id="locations" class="locations" aria-labelledby="locations-title">
-      <h2 id="locations-title" data-copy="locations">Где припарковаться</h2>
-      <div class="location-grid">
-        <article class="location">
-          <div class="location-meta">
-            <span class="location-type"><span class="icon icon-garage" aria-hidden="true"></span><span data-copy="garage">Гараж</span></span>
-            <span class="capacity" data-copy="twoSpaces">2 места</span>
-          </div>
-          <h3 id="parking-garage-address" lang="cs">Pod Jelením skokem 2109/36</h3>
-          <div class="location-actions">
-            <a class="map-link" href="https://maps.app.goo.gl/oqD6npAHLf9ZNYXv9" target="_blank" rel="noopener" aria-label="Гараж на Google Maps" data-label="garageMap"><span class="icon icon-pin" aria-hidden="true"></span><span data-copy="map">Открыть в Google Maps</span></a>
-            <a class="choose-link" href="#booking" data-parking-choice="garage" data-copy="chooseGarage" hidden>Выбрать гараж</a>
-          </div>
-          <dl class="instructions">
-            <div>
-              <dt data-copy="entry">Въезд</dt>
-              <dd data-copy="garageEntry">Позвоните оператору, чтобы он открыл ворота удалённо. Ключа нет.</dd>
-            </div>
-            <div>
-              <dt data-copy="exit">Выезд</dt>
-              <dd data-copy="garageExit">Нажмите кнопку открытия ворот изнутри.</dd>
-            </div>
+<main>
+  <section id="places" class="band">
+    <div class="wrap">
+      <h2 data-t="placesH">Где парковаться</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="ch"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><path d="M4 14 16 5l12 9v14H4z"/><path d="M9 28V17h14v11M9 21h14M9 25h14"/></svg><span data-t="garage">Гараж</span><span class="cap" data-t="two">2 места</span></div>
+          <h3 class="addr" lang="cs">Pod Jelením skokem 2109/36</h3>
+          <a class="map" href="https://maps.app.goo.gl/oqD6npAHLf9ZNYXv9" target="_blank" rel="noopener"><span data-t="map">Открыть на карте</span> ↗</a>
+          <dl class="steps">
+            <div><dt data-t="in">Въезд</dt><dd data-t="gIn">Позвоните оператору, он откроет ворота удалённо. Ключа нет.</dd></div>
+            <div><dt data-t="out">Выезд</dt><dd data-t="gOut">Нажмите кнопку открытия ворот внутри гаража.</dd></div>
           </dl>
         </article>
-        <article class="location">
-          <div class="location-meta">
-            <span class="location-type"><span class="icon icon-street" aria-hidden="true">P</span><span data-copy="street">Уличное место</span></span>
-            <span class="capacity" data-copy="oneSpace">1 место</span>
-          </div>
-          <h3 id="parking-street-address" lang="cs">Ivana Petroviče Pavlova 26</h3>
-          <div class="location-actions">
-            <a class="map-link" href="https://maps.app.goo.gl/muhcbeJT3kcNtXMg6" target="_blank" rel="noopener" aria-label="Уличное место на Google Maps" data-label="streetMap"><span class="icon icon-pin" aria-hidden="true"></span><span data-copy="map">Открыть в Google Maps</span></a>
-            <a class="choose-link" href="#booking" data-parking-choice="street" data-copy="chooseStreet" hidden>Выбрать место</a>
-          </div>
-          <dl class="instructions">
-            <div>
-              <dt data-copy="entry">Въезд</dt>
-              <dd data-copy="streetEntry">Место закрыто блокиратором. При бронировании вы получите пульт, чтобы его опустить.</dd>
-            </div>
-            <div>
-              <dt data-copy="temporaryExit">Временный выезд</dt>
-              <dd data-copy="streetExit">Поднимайте блокиратор пультом, когда уезжаете на время.</dd>
-            </div>
-            <div>
-              <dt data-copy="remote">Возврат пульта</dt>
-              <dd data-copy="remoteReturn">При окончательном выезде передайте пульт лично сотруднику.</dd>
-            </div>
+        <article class="card">
+          <div class="ch"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M7 28V10M4 28h6"/><rect x="7" y="11" width="22" height="5" rx="2"/><path d="M13 11l-3 5M19 11l-3 5M25 11l-3 5"/></svg><span data-t="street">Место на улице</span><span class="cap" data-t="one">1 место</span></div>
+          <h3 class="addr" lang="cs">Ivana Petroviče Pavlova 26</h3>
+          <a class="map" href="https://maps.app.goo.gl/muhcbeJT3kcNtXMg6" target="_blank" rel="noopener"><span data-t="map">Открыть на карте</span> ↗</a>
+          <dl class="steps">
+            <div><dt data-t="in">Въезд</dt><dd data-t="sIn">Место закрыто блокиратором. Пульт, чтобы его опустить, выдаём при бронировании.</dd></div>
+            <div><dt data-t="sTmpT">Отъезд на время</dt><dd data-t="sTmp">Поднимите блокиратор пультом.</dd></div>
+            <div><dt data-t="sOutT">Окончательный выезд</dt><dd data-t="sOut">Передайте пульт сотруднику лично.</dd></div>
           </dl>
         </article>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <div class="details">
-      <section id="booking" class="booking" aria-labelledby="booking-title" tabindex="-1">
-        <h2 id="booking-title" data-copy="booking">Заявка на парковку</h2>
-        <p data-copy="bookingIntro">Мы подтвердим наличие места в WhatsApp. Оплата банковским переводом после подтверждения.</p>
-        <form id="booking-form" method="get" target="_blank" rel="noopener noreferrer" hidden>
-          <div>
-            <label class="field">
-              <span data-copy="parkingField">Парковка</span>
-              <select id="booking-location" required aria-describedby="booking-address">
-                <option value="" data-copy="selectLocation">Выберите парковку</option>
-                <option value="garage" data-copy="garage">Гараж</option>
-                <option value="street" data-copy="street">Уличное место</option>
-              </select>
-            </label>
-            <p id="booking-address" class="booking-address" lang="cs" hidden></p>
-          </div>
-          <div class="field-pair date-fields">
-            <label class="field">
-              <span class="field-title"><span data-copy="arrival">Заезд</span><small data-copy="arrivalTime">после 12:00</small></span>
-              <input id="booking-arrival" type="date" max="9999-12-30" required aria-describedby="date-error">
-            </label>
-            <label class="field">
-              <span class="field-title"><span data-copy="checkout">Выезд</span><small data-copy="departureTime">до 12:00</small></span>
-              <input id="booking-departure" type="date" max="9999-12-31" required aria-describedby="date-error">
-            </label>
-          </div>
-          <p id="date-error" class="date-error" aria-live="polite" hidden></p>
-          <div class="field-pair">
-            <label class="field">
-              <span data-copy="firstName">Имя</span>
-              <input id="booking-first-name" type="text" autocomplete="given-name" maxlength="70" pattern=".*\S.*" required>
-            </label>
-            <label class="field">
-              <span data-copy="lastName">Фамилия</span>
-              <input id="booking-last-name" type="text" autocomplete="family-name" maxlength="70" pattern=".*\S.*" required>
-            </label>
-          </div>
-          <label class="field">
-            <span data-copy="plate">Номер машины</span>
-            <input id="booking-plate" type="text" autocapitalize="characters" spellcheck="false" maxlength="25" pattern=".*\S.*" required>
-          </label>
-          <div class="booking-quote" aria-live="polite" aria-atomic="true">
-            <div>
-              <strong data-copy="estimatedCost">Расчётная стоимость</strong>
-              <span data-copy="chooseDates">Выберите даты</span>
-              <span id="booking-duration" hidden></span>
+  <section id="book" class="band tint">
+    <div class="wrap bk">
+      <div class="bk-l">
+        <h2 data-t="bookH">Заявка на парковку</h2>
+        <p data-t="bookP">Заявка уходит в WhatsApp. Мы подтвердим место, оплата банковским переводом после подтверждения.</p>
+        <form id="f" novalidate>
+          <fieldset>
+            <legend data-t="fSpot">Место</legend>
+            <div class="seg">
+              <label class="opt"><input type="radio" name="spot" id="spot-garage" value="garage" checked><span><b data-t="garage">Гараж</b><small lang="cs">Pod Jelením skokem 2109/36</small></span></label>
+              <label class="opt"><input type="radio" name="spot" id="spot-street" value="street"><span><b data-t="street">Место на улице</b><small lang="cs">Ivana Petroviče Pavlova 26</small></span></label>
             </div>
-            <output id="booking-total" for="booking-arrival booking-departure" aria-live="off">20 € / сутки</output>
+          </fieldset>
+          <div class="two">
+            <label class="f"><span><span data-t="fIn">Заезд</span><small data-t="fInS">после 12:00</small></span><input type="date" id="din" required></label>
+            <label class="f"><span><span data-t="fOut">Выезд</span><small data-t="fOutS">до 12:00</small></span><input type="date" id="dout" required></label>
           </div>
-          <input id="booking-message" type="hidden" name="text">
-          <button class="book-button" type="submit"><span class="icon icon-chat" aria-hidden="true"></span><span data-copy="openWhatsApp">Продолжить в WhatsApp</span></button>
-          <p class="booking-hint" data-copy="sendHint">Заявка откроется в чате. Нажмите «Отправить» в WhatsApp.</p>
+          <label class="f"><span data-t="fName">Имя и фамилия</span><input id="name" autocomplete="name" maxlength="80" required></label>
+          <label class="f"><span data-t="fPlate">Номер машины</span><input id="plate" maxlength="20" autocapitalize="characters" autocomplete="off" spellcheck="false" required></label>
         </form>
-        <p class="direct-contact"><a href="https://wa.me/420777795066" data-whatsapp data-copy="directContact">Написать напрямую в WhatsApp</a> <span dir="ltr">+420 777 795 066</span></p>
-      </section>
-      <section id="rules" class="rules" aria-labelledby="rules-title">
-        <h2 id="rules-title" data-copy="rules">Правила</h2>
-        <dl class="times">
-          <div><dt data-copy="arrival">Заезд</dt><dd><span data-copy="after">после</span> <time datetime="12:00">12:00</time></dd></div>
-          <div><dt data-copy="departure">Выезд на следующий день</dt><dd><span data-copy="before">до</span> <time datetime="12:00">12:00</time></dd></div>
-        </dl>
-        <ul class="rules-list">
-          <li data-copy="extraDay">Если машина остаётся после 12:00 в день выезда, автоматически начисляются ещё сутки.</li>
-          <li data-copy="extension">Согласуйте продление с оператором заранее.</li>
-          <li data-copy="notify">При выезде сообщите оператору в WhatsApp.</li>
-        </ul>
-        <p class="penalty"><strong data-copy="violation">Нарушение правил</strong><span data-copy="penalty">Эвакуация или блокировка колёс. Штраф 100 € плюс расходы на эвакуацию.</span></p>
-      </section>
+      </div>
+      <aside class="sum" aria-live="polite">
+        <p class="sum-h" data-t="sumH">Стоимость</p>
+        <p class="total" id="total">20 €</p>
+        <p class="calc" id="calc">1 сутки × 20 €</p>
+        <p class="sum-spot" id="sumSpot">Гараж · Pod Jelením skokem 2109/36</p>
+        <p class="err" id="err" role="alert" hidden></p>
+        <a class="btn" id="send" href="https://wa.me/420777795066" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5 5.3 16A8 8 0 1 1 8 18.7z"/></svg><span data-t="send">Отправить в WhatsApp</span></a>
+        <p class="hint" data-t="hint">Откроется чат с готовым текстом. Нажмите «Отправить».</p>
+      </aside>
     </div>
-  </main>
+  </section>
 
-  <footer class="footer wrap">
-    <span class="brand"><span class="brand-sign" aria-hidden="true">P</span><span lang="en">Spa travel Czech</span></span>
-    <small class="credit"><span data-copy="credit">Фото</span> <a href="https://commons.wikimedia.org/wiki/File:Karlovy_Vary_-_2021.jpg" target="_blank" rel="noopener">rboed</a> · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a></small>
-  </footer>
+  <section id="rules" class="band">
+    <div class="wrap rl">
+      <div>
+        <h2 data-t="rulesH">Правила</h2>
+        <dl class="times">
+          <div><dt data-t="fIn">Заезд</dt><dd><small data-t="after">после</small>12:00</dd></div>
+          <div><dt data-t="rOut">Выезд на следующий день</dt><dd><small data-t="before">до</small>12:00</dd></div>
+        </dl>
+      </div>
+      <div>
+        <ul class="rules">
+          <li data-t="r1">Если машина стоит после 12:00 в день выезда, автоматически начисляются ещё сутки.</li>
+          <li data-t="r2">Продление согласуйте с оператором заранее.</li>
+          <li data-t="r3">При выезде напишите оператору в WhatsApp.</li>
+        </ul>
+        <p class="pen"><b data-t="penH">Нарушение правил</b><span data-t="pen">Эвакуация или блокировка колёс. Штраф 100 € плюс расходы на эвакуацию.</span></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a class="logo" href="#"><i aria-hidden="true">P</i><span lang="en">Spa travel Czech</span></a>
+    <p class="wa2"><span data-t="footQ">Вопросы и бронь</span><a data-wa href="https://wa.me/420777795066">WhatsApp +420 777 795 066</a></p>
+  </div>
+</footer>
+
+<script>
+{
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const PHONE = '420777795066', RATE = 20, DAY = 864e5;
+const SPOTS = { garage: 'Pod Jelením skokem 2109/36', street: 'Ivana Petroviče Pavlova 26' };
+
+const X = {
+  ru: { loc: 'ru-RU', ttl: 'Парковка в Карловых Варах', desc: 'Парковка в центре Карловых Вар за 20 € в сутки. Гараж и место на улице в 5 минутах пешком от источников. Бронь через WhatsApp.', head: 'Заявка на парковку в Карловых Варах', eD: 'Выезд должен быть позже заезда.', eP: 'Заезд не раньше сегодняшнего дня.', eF: 'Заполните имя и номер машины.', hello: 'Здравствуйте! Хочу забронировать парковку в Карловых Варах.', dw: { one: 'сутки', few: 'суток', many: 'суток', other: 'суток' } },
+  cs: { loc: 'cs-CZ', ttl: 'Parkování Karlovy Vary', desc: 'Parkování v centru Karlových Varů za 20 € na den. Garáž a venkovní stání 5 minut pěšky od pramenů. Rezervace přes WhatsApp.', head: 'Žádost o parkování v Karlových Varech', eD: 'Odjezd musí být po dni příjezdu.', eP: 'Příjezd nejdříve dnes.', eF: 'Vyplňte jméno a registrační značku.', hello: 'Dobrý den, rád/a bych si rezervoval/a parkování v Karlových Varech.', dw: { one: 'den', few: 'dny', many: 'dne', other: 'dní' } },
+  en: { loc: 'en-GB', ttl: 'Karlovy Vary Parking', desc: 'Parking in central Karlovy Vary for €20 per day. A garage and an outdoor space, a 5-minute walk from the springs. Book via WhatsApp.', head: 'Parking request in Karlovy Vary', eD: 'Departure must be after arrival.', eP: 'Arrival can’t be before today.', eF: 'Enter your name and registration number.', hello: 'Hello, I’d like to book parking in Karlovy Vary.', dw: { one: 'day', other: 'days' } },
+};
+const T = {
+  cs: { nPlaces: 'Místa', nBook: 'Rezervace', nRules: 'Pravidla', h1: 'Parkování v centru Karlových Varů', lead: '5 minut pěšky od pramenů a hotelů v centru. Garáž a venkovní stání, celkem 3 místa.', per: 'za den', cta: 'Rezervovat', orWrite: 'nebo napište na WhatsApp', placesH: 'Kde parkovat', garage: 'Garáž', street: 'Venkovní stání', two: '2 místa', one: '1 místo', map: 'Otevřít v mapě', in: 'Vjezd', out: 'Výjezd', gIn: 'Zavolejte obsluze, vrata vám otevře na dálku. Klíč se nepředává.', gOut: 'Uvnitř garáže stiskněte tlačítko pro otevření vrat.', sIn: 'Stání chrání parkovací zábrana. Ovladač k jejímu sklopení dostanete při rezervaci.', sTmpT: 'Dočasný odjezd', sTmp: 'Zábranu zvedněte ovladačem.', sOutT: 'Konečný odjezd', sOut: 'Ovladač předejte osobně obsluze.', bookH: 'Žádost o rezervaci', bookP: 'Žádost se odešle přes WhatsApp. Potvrdíme místo, platba bankovním převodem po potvrzení.', fSpot: 'Místo', fIn: 'Příjezd', fInS: 'po 12:00', fOut: 'Odjezd', fOutS: 'do 12:00', fName: 'Jméno a příjmení', fPlate: 'Registrační značka', sumH: 'Cena', send: 'Odeslat přes WhatsApp', hint: 'Otevře se chat s připraveným textem. Klepněte na Odeslat.', rulesH: 'Pravidla', rOut: 'Odjezd následující den', after: 'po', before: 'do', r1: 'Pokud vozidlo stojí po 12:00 v den odjezdu, automaticky se účtuje další den.', r2: 'Prodloužení si domluvte s obsluhou předem.', r3: 'Při odjezdu napište obsluze na WhatsApp.', penH: 'Porušení pravidel', pen: 'Odtah nebo botička. Pokuta 100 € plus náklady na odtah.', footQ: 'Dotazy a rezervace' },
+  en: { nPlaces: 'Locations', nBook: 'Book', nRules: 'Rules', h1: 'Parking in central Karlovy Vary', lead: 'A 5-minute walk to the springs and central hotels. A garage and an outdoor space, 3 spots in total.', per: 'per day', cta: 'Book now', orWrite: 'or message us on WhatsApp', placesH: 'Where to park', garage: 'Garage', street: 'Outdoor space', two: '2 spots', one: '1 spot', map: 'Open in Maps', in: 'Entry', out: 'Exit', gIn: 'Call the operator and the gate is opened remotely. No key is provided.', gOut: 'Press the gate button inside the garage.', sIn: 'A parking barrier guards the space. You get a remote to lower it when you book.', sTmpT: 'Leaving for a while', sTmp: 'Raise the barrier with the remote.', sOutT: 'Final departure', sOut: 'Hand the remote to a member of staff in person.', bookH: 'Request a spot', bookP: 'Your request goes to WhatsApp. We confirm the spot, and you pay by bank transfer after confirmation.', fSpot: 'Spot', fIn: 'Arrival', fInS: 'after 12:00', fOut: 'Departure', fOutS: 'by 12:00', fName: 'Full name', fPlate: 'Registration number', sumH: 'Price', send: 'Send via WhatsApp', hint: 'A chat opens with the text ready. Tap Send.', rulesH: 'Rules', rOut: 'Departure next day', after: 'after', before: 'by', r1: 'If the car is still parked after 12:00 on departure day, another day is charged automatically.', r2: 'Agree any extension with the operator in advance.', r3: 'Message the operator on WhatsApp when you leave.', penH: 'Rule violations', pen: 'Towing or wheel clamp. €100 fine plus towing costs.', footQ: 'Questions and bookings' },
+};
+const nodes = $$('[data-t]');
+T.ru = {};
+for (const n of nodes) T.ru[n.dataset.t] ??= n.textContent;
+
+const din = $('#din'), dout = $('#dout'), nameI = $('#name'), plate = $('#plate'), err = $('#err'), send = $('#send');
+const prague = () => new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Prague', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+const addDays = (iso, n) => new Date(Date.parse(iso) + n * DAY).toISOString().slice(0, 10);
+const wa = text => `https://wa.me/${PHONE}?text=${encodeURIComponent(text)}`;
+let lang = 'ru';
+
+function state() {
+  const L = X[lang], t = T[lang];
+  const eur = new Intl.NumberFormat(L.loc, { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
+  const spot = $('input[name=spot]:checked').value;
+  const a = din.value, b = dout.value, today = prague();
+  const n = a && b ? Math.round((Date.parse(b) - Date.parse(a)) / DAY) : 0;
+  const days = n > 0 ? `${n} ${L.dw[new Intl.PluralRules(L.loc).select(n)] ?? L.dw.other}` : '';
+  return { L, t, eur, spot, a, b, n, days, today };
+}
+
+function update() {
+  const { L, t, eur, spot, a, b, n, days, today } = state();
+  din.min = today;
+  dout.min = addDays(a && a >= today ? a : today, 1);
+  $('#price').textContent = eur.format(RATE);
+  $('#total').textContent = eur.format(n > 0 ? n * RATE : RATE);
+  $('#calc').textContent = n > 0 ? `${days} × ${eur.format(RATE)}` : `${eur.format(RATE)} ${t.per}`;
+  $('#sumSpot').textContent = `${t[spot]} · ${SPOTS[spot]}`;
+  const fmt = v => new Intl.DateTimeFormat(L.loc, { weekday: 'short', day: 'numeric', month: 'long', timeZone: 'UTC' }).format(Date.parse(v));
+  const lines = [L.head, `${t[spot]} · ${SPOTS[spot]}`];
+  if (a) lines.push(`${t.fIn} · ${fmt(a)}, ${t.fInS}`);
+  if (b) lines.push(`${t.fOut} · ${fmt(b)}, ${t.fOutS}`);
+  if (n > 0) lines.push(`${t.sumH} · ${days} × ${eur.format(RATE)} = ${eur.format(n * RATE)}`);
+  lines.push(`${t.fName} · ${nameI.value.trim()}`, `${t.fPlate} · ${plate.value.trim().toUpperCase()}`);
+  send.href = wa(lines.join('\n'));
+}
+
+function check() {
+  const { L, a, b, today } = state();
+  for (const i of [din, dout, nameI, plate]) i.removeAttribute('aria-invalid');
+  let bad = null, msg = '';
+  if (!a || a < today) [bad, msg] = [din, L.eP];
+  else if (!b || b <= a) [bad, msg] = [dout, L.eD];
+  else if (!nameI.value.trim()) [bad, msg] = [nameI, L.eF];
+  else if (!plate.value.trim()) [bad, msg] = [plate, L.eF];
+  err.textContent = msg;
+  err.hidden = !bad;
+  if (bad) { bad.setAttribute('aria-invalid', 'true'); bad.focus(); }
+  return !bad;
+}
+
+function setLang(l, save) {
+  lang = l;
+  document.documentElement.lang = l;
+  for (const n of nodes) n.textContent = T[l][n.dataset.t] ?? T.ru[n.dataset.t];
+  for (const btn of $$('[data-l]')) btn.setAttribute('aria-pressed', String(btn.dataset.l === l));
+  document.title = X[l].ttl;
+  $('meta[name=description]').content = X[l].desc;
+  for (const link of $$('[data-wa]')) link.href = wa(X[l].hello);
+  if (save) {
+    try { localStorage.setItem('kv-lang', l); } catch {}
+    try { const u = new URL(location.href); u.searchParams.set('lang', l); history.replaceState(null, '', u); } catch {}
+  }
+  if (!err.hidden) check();
+  update();
+}
+
+function pickLang() {
+  const q = new URLSearchParams(location.search).get('lang');
+  const fromUrl = q === 'cz' ? 'cs' : q;
+  if (X[fromUrl]) return fromUrl;
+  try { const s = localStorage.getItem('kv-lang'); if (X[s]) return s; } catch {}
+  for (const s of navigator.languages ?? [navigator.language ?? '']) {
+    if (/^(cs|sk)/i.test(s)) return 'cs';
+    if (/^(ru|uk|be|kk)/i.test(s)) return 'ru';
+    if (/^en/i.test(s)) return 'en';
+  }
+  return 'en';
+}
+
+const today = prague();
+din.value = today;
+dout.value = addDays(today, 1);
+$('#f').addEventListener('input', () => { if (!err.hidden) check(); update(); });
+$('#f').addEventListener('submit', e => { e.preventDefault(); if (check()) send.click(); });
+send.addEventListener('click', e => { update(); if (!check()) e.preventDefault(); });
+for (const btn of $$('[data-l]')) btn.addEventListener('click', () => setLang(btn.dataset.l, true));
+window.addEventListener('pageshow', update);
+setLang(pickLang(), false);
+
+const scene = $('#scene');
+let seed = 11;
+const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+const W = 1600, B = 296;
+const yFar = x => 112 + 34 * Math.sin(x / 260 + .5) + 16 * Math.sin(x / 110);
+const yNear = x => 164 + 18 * Math.sin(x / 170 + 2) + 9 * Math.sin(x / 60);
+const hill = f => { let d = `M0,${B}`; for (let x = 0; x <= W; x += 20) d += ` L${x},${f(x).toFixed(1)}`; return `${d} L${W},${B}Z`; };
+let svg = `<defs><linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--w1)"/><stop offset="1" style="stop-color:var(--w2)"/></linearGradient></defs>`;
+svg += `<path class="h1" d="${hill(yFar)}"/><path class="h2" d="${hill(yNear)}"/>`;
+for (let x = -10; x < W + 20; x += 18 + rnd() * 14) {
+  const y = yNear(x) + 4 + rnd() * 8, r = 9 + rnd() * 9;
+  svg += `<circle class="tr" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(1)}"/><circle class="tl" cx="${(x - r * .3).toFixed(1)}" cy="${(y - r * .3).toFixed(1)}" r="${(r * .45).toFixed(1)}"/>`;
+}
+let houses = '', windows = '';
+for (let x = -30; x < W + 30;) {
+  const w = 72 + rnd() * 64 | 0, h = 96 + rnd() * 92 | 0, top = B - h, kind = rnd(), face = `f${rnd() * 8 | 0}`;
+  houses += `<rect class="${face}" x="${x}" y="${top}" width="${w}" height="${h}"/><rect class="sh" x="${x + w * .8}" y="${top}" width="${w * .2}" height="${h}"/><rect class="lt" x="${x}" y="${top}" width="${w}" height="4"/>`;
+  if (kind < .42) {
+    const apex = top - 38 - rnd() * 16;
+    houses += `<path class="rf" d="M${x - 5},${top} L${x + w / 2},${apex} L${x + w + 5},${top}Z"/><path class="sh" d="M${x + w / 2},${apex} L${x + w + 5},${top} L${x + w / 2},${top}Z"/>`;
+  } else if (kind < .86) {
+    houses += `<path class="rs" d="M${x - 3},${top} L${x + 10},${top - 26} L${x + w - 10},${top - 26} L${x + w + 3},${top}Z"/>`;
+  } else {
+    const c = x + w / 2;
+    houses += `<rect class="${face}" x="${c - 18}" y="${top - 34}" width="36" height="34"/><path class="dm" d="M${c - 22},${top - 34} Q${c},${top - 86} ${c + 22},${top - 34}Z"/><rect class="dm" x="${c - 1.5}" y="${top - 78}" width="3" height="20"/>`;
+  }
+  const cols = Math.max(2, Math.floor((w - 12) / 26)), rows = Math.max(2, Math.floor((h - 40) / 38)), gap = (w - cols * 12) / (cols + 1);
+  for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) {
+    windows += `<rect class="${rnd() < .35 ? 'w2' : 'w'}" x="${(x + gap + c * (12 + gap)).toFixed(1)}" y="${top + 16 + r * 38}" width="12" height="20" rx="5"/>`;
+  }
+  x += w - 2;
+}
+svg += houses + windows;
+svg += `<rect class="rd" x="0" y="${B}" width="${W}" height="34"/><line class="ln" x1="0" y1="${B + 17}" x2="${W}" y2="${B + 17}"/><rect class="st" x="0" y="${B + 34}" width="${W}" height="10"/><rect fill="url(#water)" x="0" y="${B + 44}" width="${W}" height="${380 - B - 44}"/>`;
+let ripples = '';
+for (let i = 0; i < 60; i++) { const x = rnd() * W * 1.1 - 40, y = B + 54 + rnd() * 28; ripples += `<line x1="${x.toFixed(0)}" y1="${y.toFixed(0)}" x2="${(x + 16 + rnd() * 30).toFixed(0)}" y2="${y.toFixed(0)}"/>`; }
+svg += `<g class="rip">${ripples}</g>`;
+svg += `<rect class="pst" x="905" y="214" width="6" height="108"/><rect class="sg" x="884" y="168" width="48" height="48" rx="7"/><text class="sgt" x="908" y="204" text-anchor="middle">P</text>`;
+svg += `<g transform="translate(690 280) scale(.85)"><ellipse class="shd" cx="78" cy="51" rx="76" ry="5"/><path class="b" d="M6 42V27Q8 18 22 16L46 14 64 1H112L136 14Q150 17 152 28V42Z"/><path class="g" d="M52 14 67 4H88V14ZM93 4H110L127 14H93Z"/><path class="sh" d="M6 33H152V42H6Z"/><rect class="hl" x="144" y="21" width="8" height="5" rx="2"/><circle class="k" cx="36" cy="42" r="13"/><circle class="hb" cx="36" cy="42" r="5"/><circle class="k" cx="122" cy="42" r="13"/><circle class="hb" cx="122" cy="42" r="5"/></g>`;
+scene.innerHTML = svg;
+}
+</script>
 </body>
 </html>
