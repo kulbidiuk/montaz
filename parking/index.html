@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f2">
+  <meta name="description" content="Парковка в центре Карловых Вар за 20 € в сутки. Гараж и уличное место в 5 минутах пешком от источников и центральных отелей. Бронирование в WhatsApp.">
+  <title>Парковка в центре Карловых Вар | Spa travel Czech</title>
+  <link rel="icon" href="assets/parking.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="languages.js" defer></script>
+  <script src="booking.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-copy="skip">К содержанию</a>
+  <header class="topbar wrap">
+    <a class="brand" href="#main">
+      <span class="brand-sign" aria-hidden="true">P</span>
+      <span lang="en">Spa travel Czech</span>
+    </a>
+    <nav class="site-nav" aria-label="Разделы сайта" data-label="navigation">
+      <a href="#locations" data-copy="locations">Где припарковаться</a>
+      <a href="#rules" data-copy="rules">Правила</a>
+    </nav>
+    <div class="language-picker" role="group" aria-label="Язык страницы" data-label="language" hidden>
+      <button type="button" data-language="ru" lang="ru" aria-label="Русский" aria-pressed="true">RU</button>
+      <button type="button" data-language="cs" lang="cs" aria-label="Čeština" aria-pressed="false">CZ</button>
+      <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-content">
+        <h1 id="page-title"><span data-copy="titleLead">Парковка в центре</span> <span class="hero-city" data-copy="titleCity">Карловых Вар</span></h1>
+        <p class="hero-intro" data-copy="intro">В 5 минутах пешком от источников и отелей в центре.</p>
+        <div class="hero-offer">
+          <p class="price"><strong data-copy="price">20&nbsp;€</strong> <span data-copy="day">в сутки</span></p>
+          <p class="availability" data-copy="availability">Мест мало, бронируйте заранее.</p>
+        </div>
+        <a class="book-button" href="https://wa.me/420777795066" id="hero-booking">
+          <span class="icon icon-chat" aria-hidden="true"></span><span data-copy="reserve">Забронировать</span>
+        </a>
+      </div>
+      <figure class="hero-photo">
+        <img src="assets/karlovy-vary.webp" srcset="assets/karlovy-vary-640.webp 640w, assets/karlovy-vary.webp 1280w" sizes="(min-width: 76rem) 560px, (min-width: 52rem) 46vw, 95vw" width="1280" height="856" fetchpriority="high" alt="Исторические здания вдоль реки Теплы в Карловых Варах" data-alt="photoAlt">
+        <figcaption class="photo-caption" lang="cs"><span class="icon icon-pin" aria-hidden="true"></span>Karlovy Vary, Česko</figcaption>
+      </figure>
+    </section>
+
+    <section id="locations" class="locations" aria-labelledby="locations-title">
+      <h2 id="locations-title" data-copy="locations">Где припарковаться</h2>
+      <div class="location-grid">
+        <article class="location">
+          <div class="location-meta">
+            <span class="location-type"><span class="icon icon-garage" aria-hidden="true"></span><span data-copy="garage">Гараж</span></span>
+            <span class="capacity" data-copy="twoSpaces">2 места</span>
+          </div>
+          <h3 id="parking-garage-address" lang="cs">Pod Jelením skokem 2109/36</h3>
+          <div class="location-actions">
+            <a class="map-link" href="https://maps.app.goo.gl/oqD6npAHLf9ZNYXv9" target="_blank" rel="noopener" aria-label="Гараж на Google Maps" data-label="garageMap"><span class="icon icon-pin" aria-hidden="true"></span><span data-copy="map">Открыть в Google Maps</span></a>
+            <a class="choose-link" href="#booking" data-parking-choice="garage" data-copy="chooseGarage" hidden>Выбрать гараж</a>
+          </div>
+          <dl class="instructions">
+            <div>
+              <dt data-copy="entry">Въезд</dt>
+              <dd data-copy="garageEntry">Позвоните оператору, чтобы он открыл ворота удалённо. Ключа нет.</dd>
+            </div>
+            <div>
+              <dt data-copy="exit">Выезд</dt>
+              <dd data-copy="garageExit">Нажмите кнопку открытия ворот изнутри.</dd>
+            </div>
+          </dl>
+        </article>
+        <article class="location">
+          <div class="location-meta">
+            <span class="location-type"><span class="icon icon-street" aria-hidden="true">P</span><span data-copy="street">Уличное место</span></span>
+            <span class="capacity" data-copy="oneSpace">1 место</span>
+          </div>
+          <h3 id="parking-street-address" lang="cs">Ivana Petroviče Pavlova 26</h3>
+          <div class="location-actions">
+            <a class="map-link" href="https://maps.app.goo.gl/muhcbeJT3kcNtXMg6" target="_blank" rel="noopener" aria-label="Уличное место на Google Maps" data-label="streetMap"><span class="icon icon-pin" aria-hidden="true"></span><span data-copy="map">Открыть в Google Maps</span></a>
+            <a class="choose-link" href="#booking" data-parking-choice="street" data-copy="chooseStreet" hidden>Выбрать место</a>
+          </div>
+          <dl class="instructions">
+            <div>
+              <dt data-copy="entry">Въезд</dt>
+              <dd data-copy="streetEntry">Место закрыто блокиратором. При бронировании вы получите пульт, чтобы его опустить.</dd>
+            </div>
+            <div>
+              <dt data-copy="temporaryExit">Временный выезд</dt>
+              <dd data-copy="streetExit">Поднимайте блокиратор пультом, когда уезжаете на время.</dd>
+            </div>
+            <div>
+              <dt data-copy="remote">Возврат пульта</dt>
+              <dd data-copy="remoteReturn">При окончательном выезде передайте пульт лично сотруднику.</dd>
+            </div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <div class="details">
+      <section id="booking" class="booking" aria-labelledby="booking-title" tabindex="-1">
+        <h2 id="booking-title" data-copy="booking">Заявка на парковку</h2>
+        <p data-copy="bookingIntro">Мы подтвердим наличие места в WhatsApp. Оплата банковским переводом после подтверждения.</p>
+        <form id="booking-form" method="get" target="_blank" rel="noopener noreferrer" hidden>
+          <div>
+            <label class="field">
+              <span data-copy="parkingField">Парковка</span>
+              <select id="booking-location" required aria-describedby="booking-address">
+                <option value="" data-copy="selectLocation">Выберите парковку</option>
+                <option value="garage" data-copy="garage">Гараж</option>
+                <option value="street" data-copy="street">Уличное место</option>
+              </select>
+            </label>
+            <p id="booking-address" class="booking-address" lang="cs" hidden></p>
+          </div>
+          <div class="field-pair date-fields">
+            <label class="field">
+              <span class="field-title"><span data-copy="arrival">Заезд</span><small data-copy="arrivalTime">после 12:00</small></span>
+              <input id="booking-arrival" type="date" max="9999-12-30" required aria-describedby="date-error">
+            </label>
+            <label class="field">
+              <span class="field-title"><span data-copy="checkout">Выезд</span><small data-copy="departureTime">до 12:00</small></span>
+              <input id="booking-departure" type="date" max="9999-12-31" required aria-describedby="date-error">
+            </label>
+          </div>
+          <p id="date-error" class="date-error" aria-live="polite" hidden></p>
+          <div class="field-pair">
+            <label class="field">
+              <span data-copy="firstName">Имя</span>
+              <input id="booking-first-name" type="text" autocomplete="given-name" maxlength="70" pattern=".*\S.*" required>
+            </label>
+            <label class="field">
+              <span data-copy="lastName">Фамилия</span>
+              <input id="booking-last-name" type="text" autocomplete="family-name" maxlength="70" pattern=".*\S.*" required>
+            </label>
+          </div>
+          <label class="field">
+            <span data-copy="plate">Номер машины</span>
+            <input id="booking-plate" type="text" autocapitalize="characters" spellcheck="false" maxlength="25" pattern=".*\S.*" required>
+          </label>
+          <div class="booking-quote" aria-live="polite" aria-atomic="true">
+            <div>
+              <strong data-copy="estimatedCost">Расчётная стоимость</strong>
+              <span data-copy="chooseDates">Выберите даты</span>
+              <span id="booking-duration" hidden></span>
+            </div>
+            <output id="booking-total" for="booking-arrival booking-departure" aria-live="off">20 € / сутки</output>
+          </div>
+          <input id="booking-message" type="hidden" name="text">
+          <button class="book-button" type="submit"><span class="icon icon-chat" aria-hidden="true"></span><span data-copy="openWhatsApp">Продолжить в WhatsApp</span></button>
+          <p class="booking-hint" data-copy="sendHint">Заявка откроется в чате. Нажмите «Отправить» в WhatsApp.</p>
+        </form>
+        <p class="direct-contact"><a href="https://wa.me/420777795066" data-whatsapp data-copy="directContact">Написать напрямую в WhatsApp</a> <span dir="ltr">+420 777 795 066</span></p>
+      </section>
+      <section id="rules" class="rules" aria-labelledby="rules-title">
+        <h2 id="rules-title" data-copy="rules">Правила</h2>
+        <dl class="times">
+          <div><dt data-copy="arrival">Заезд</dt><dd><span data-copy="after">после</span> <time datetime="12:00">12:00</time></dd></div>
+          <div><dt data-copy="departure">Выезд на следующий день</dt><dd><span data-copy="before">до</span> <time datetime="12:00">12:00</time></dd></div>
+        </dl>
+        <ul class="rules-list">
+          <li data-copy="extraDay">Если машина остаётся после 12:00 в день выезда, автоматически начисляются ещё сутки.</li>
+          <li data-copy="extension">Согласуйте продление с оператором заранее.</li>
+          <li data-copy="notify">При выезде сообщите оператору в WhatsApp.</li>
+        </ul>
+        <p class="penalty"><strong data-copy="violation">Нарушение правил</strong><span data-copy="penalty">Эвакуация или блокировка колёс. Штраф 100 € плюс расходы на эвакуацию.</span></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer wrap">
+    <span class="brand"><span class="brand-sign" aria-hidden="true">P</span><span lang="en">Spa travel Czech</span></span>
+    <small class="credit"><span data-copy="credit">Фото</span> <a href="https://commons.wikimedia.org/wiki/File:Karlovy_Vary_-_2021.jpg" target="_blank" rel="noopener">rboed</a> · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a></small>
+  </footer>
+</body>
+</html>
