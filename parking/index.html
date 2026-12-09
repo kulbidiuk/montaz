@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Парковка в Карловых Варах</title>
-<meta name="claude:search" content="Мини-сайт парковки в центре Карловых Вар: гараж и место на улице за 20 € в сутки. Посетитель выбирает место и даты, видит цену и отправляет заявку в WhatsApp. Ярко-синяя шапка с рисованной набережной из пастельных домов, красной машиной и знаком P. Лендинг, страница бронирования парковки.">
+<meta name="claude:search" content="Мини-сайт парковки в центре Карловых Вар: гараж и место на улице за 20 € в сутки. Посетитель смотрит оба места на встроенной карте, выбирает место и даты, видит цену и отправляет заявку в WhatsApp. Ярко-синяя шапка с рисованной набережной из пастельных домов, красной машиной и знаком P. Лендинг, страница бронирования парковки.">
 <meta name="description" content="Парковка в центре Карловых Вар за 20 € в сутки. Гараж и место на улице в 5 минутах пешком от источников. Бронь через WhatsApp.">
 <meta name="theme-color" content="#1d5fd0">
 <meta property="og:type" content="website">
@@ -78,6 +78,7 @@ h2{font:600 clamp(26px,3.6vw,40px)/1.1 Unbounded,Manrope,sans-serif;letter-spaci
 .ch svg{width:30px;height:30px;flex:none}
 .cap{margin-inline-start:auto;padding:4px 12px;border-radius:99px;background:var(--tint);color:var(--ink);font-size:14px;white-space:nowrap}
 .addr{margin-top:6px;font:600 clamp(20px,2.3vw,26px)/1.2 Unbounded,Manrope,sans-serif;letter-spacing:-.02em}
+.mapf{display:block;width:100%;height:clamp(200px,24vw,250px);margin-top:10px;border:1px solid var(--line);border-radius:14px;background:var(--tint)}
 .map{display:inline-flex;align-items:center;gap:6px;width:fit-content;min-height:44px;font-weight:700;color:var(--band)}
 :root[data-theme=dark] .map{color:#8fb4ff}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .map{color:#8fb4ff}}
@@ -165,7 +166,8 @@ legend,.f>span{display:block;margin-bottom:6px;font-weight:800;font-size:15px}
         <article class="card">
           <div class="ch"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><path d="M4 14 16 5l12 9v14H4z"/><path d="M9 28V17h14v11M9 21h14M9 25h14"/></svg><span data-t="garage">Гараж</span><span class="cap" data-t="two">2 места</span></div>
           <h3 class="addr" lang="cs">Pod Jelením skokem 2109/36</h3>
-          <a class="map" href="https://maps.app.goo.gl/oqD6npAHLf9ZNYXv9" target="_blank" rel="noopener"><span data-t="map">Открыть на карте</span> ↗</a>
+          <iframe class="mapf" data-mt="garage" src="https://maps.google.com/maps?q=Pod%20Jelen%C3%ADm%20skokem%202109%2F36%2C%20Karlovy%20Vary&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Гараж на карте"></iframe>
+          <a class="map" href="https://maps.app.goo.gl/oqD6npAHLf9ZNYXv9" target="_blank" rel="noopener"><span data-t="map">Открыть в Google Maps</span> ↗</a>
           <dl class="steps">
             <div><dt data-t="in">Въезд</dt><dd data-t="gIn">Позвоните оператору, он откроет ворота удалённо. Ключа нет.</dd></div>
             <div><dt data-t="out">Выезд</dt><dd data-t="gOut">Нажмите кнопку открытия ворот внутри гаража.</dd></div>
@@ -174,7 +176,8 @@ legend,.f>span{display:block;margin-bottom:6px;font-weight:800;font-size:15px}
         <article class="card">
           <div class="ch"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M7 28V10M4 28h6"/><rect x="7" y="11" width="22" height="5" rx="2"/><path d="M13 11l-3 5M19 11l-3 5M25 11l-3 5"/></svg><span data-t="street">Место на улице</span><span class="cap" data-t="one">1 место</span></div>
           <h3 class="addr" lang="cs">Ivana Petroviče Pavlova 26</h3>
-          <a class="map" href="https://maps.app.goo.gl/muhcbeJT3kcNtXMg6" target="_blank" rel="noopener"><span data-t="map">Открыть на карте</span> ↗</a>
+          <iframe class="mapf" data-mt="street" src="https://maps.google.com/maps?q=Ivana%20Petrovi%C4%8De%20Pavlova%2026%2C%20Karlovy%20Vary&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Место на улице на карте"></iframe>
+          <a class="map" href="https://maps.app.goo.gl/muhcbeJT3kcNtXMg6" target="_blank" rel="noopener"><span data-t="map">Открыть в Google Maps</span> ↗</a>
           <dl class="steps">
             <div><dt data-t="in">Въезд</dt><dd data-t="sIn">Место закрыто блокиратором. Пульт, чтобы его опустить, выдаём при бронировании.</dd></div>
             <div><dt data-t="sTmpT">Отъезд на время</dt><dd data-t="sTmp">Поднимите блокиратор пультом.</dd></div>
@@ -258,8 +261,8 @@ const X = {
   en: { loc: 'en-GB', ttl: 'Karlovy Vary Parking', desc: 'Parking in central Karlovy Vary for €20 per day. A garage and an outdoor space, a 5-minute walk from the springs. Book via WhatsApp.', head: 'Parking request in Karlovy Vary', eD: 'Departure must be after arrival.', eP: 'Arrival can’t be before today.', eF: 'Enter your name and registration number.', hello: 'Hello, I’d like to book parking in Karlovy Vary.', dw: { one: 'day', other: 'days' } },
 };
 const T = {
-  cs: { nPlaces: 'Místa', nBook: 'Rezervace', nRules: 'Pravidla', h1: 'Parkování v centru Karlových Varů', lead: '5 minut pěšky od pramenů a hotelů v centru. Garáž a venkovní stání, celkem 3 místa.', per: 'za den', cta: 'Rezervovat', orWrite: 'nebo napište na WhatsApp', placesH: 'Kde parkovat', garage: 'Garáž', street: 'Venkovní stání', two: '2 místa', one: '1 místo', map: 'Otevřít v mapě', in: 'Vjezd', out: 'Výjezd', gIn: 'Zavolejte obsluze, vrata vám otevře na dálku. Klíč se nepředává.', gOut: 'Uvnitř garáže stiskněte tlačítko pro otevření vrat.', sIn: 'Stání chrání parkovací zábrana. Ovladač k jejímu sklopení dostanete při rezervaci.', sTmpT: 'Dočasný odjezd', sTmp: 'Zábranu zvedněte ovladačem.', sOutT: 'Konečný odjezd', sOut: 'Ovladač předejte osobně obsluze.', bookH: 'Žádost o rezervaci', bookP: 'Žádost se odešle přes WhatsApp. Potvrdíme místo, platba bankovním převodem po potvrzení.', fSpot: 'Místo', fIn: 'Příjezd', fInS: 'po 12:00', fOut: 'Odjezd', fOutS: 'do 12:00', fName: 'Jméno a příjmení', fPlate: 'Registrační značka', sumH: 'Cena', send: 'Odeslat přes WhatsApp', hint: 'Otevře se chat s připraveným textem. Klepněte na Odeslat.', rulesH: 'Pravidla', rOut: 'Odjezd následující den', after: 'po', before: 'do', r1: 'Pokud vozidlo stojí po 12:00 v den odjezdu, automaticky se účtuje další den.', r2: 'Prodloužení si domluvte s obsluhou předem.', r3: 'Při odjezdu napište obsluze na WhatsApp.', penH: 'Porušení pravidel', pen: 'Odtah nebo botička. Pokuta 100 € plus náklady na odtah.', footQ: 'Dotazy a rezervace' },
-  en: { nPlaces: 'Locations', nBook: 'Book', nRules: 'Rules', h1: 'Parking in central Karlovy Vary', lead: 'A 5-minute walk to the springs and central hotels. A garage and an outdoor space, 3 spots in total.', per: 'per day', cta: 'Book now', orWrite: 'or message us on WhatsApp', placesH: 'Where to park', garage: 'Garage', street: 'Outdoor space', two: '2 spots', one: '1 spot', map: 'Open in Maps', in: 'Entry', out: 'Exit', gIn: 'Call the operator and the gate is opened remotely. No key is provided.', gOut: 'Press the gate button inside the garage.', sIn: 'A parking barrier guards the space. You get a remote to lower it when you book.', sTmpT: 'Leaving for a while', sTmp: 'Raise the barrier with the remote.', sOutT: 'Final departure', sOut: 'Hand the remote to a member of staff in person.', bookH: 'Request a spot', bookP: 'Your request goes to WhatsApp. We confirm the spot, and you pay by bank transfer after confirmation.', fSpot: 'Spot', fIn: 'Arrival', fInS: 'after 12:00', fOut: 'Departure', fOutS: 'by 12:00', fName: 'Full name', fPlate: 'Registration number', sumH: 'Price', send: 'Send via WhatsApp', hint: 'A chat opens with the text ready. Tap Send.', rulesH: 'Rules', rOut: 'Departure next day', after: 'after', before: 'by', r1: 'If the car is still parked after 12:00 on departure day, another day is charged automatically.', r2: 'Agree any extension with the operator in advance.', r3: 'Message the operator on WhatsApp when you leave.', penH: 'Rule violations', pen: 'Towing or wheel clamp. €100 fine plus towing costs.', footQ: 'Questions and bookings' },
+  cs: { nPlaces: 'Místa', nBook: 'Rezervace', nRules: 'Pravidla', h1: 'Parkování v centru Karlových Varů', lead: '5 minut pěšky od pramenů a hotelů v centru. Garáž a venkovní stání, celkem 3 místa.', per: 'za den', cta: 'Rezervovat', orWrite: 'nebo napište na WhatsApp', placesH: 'Kde parkovat', garage: 'Garáž', street: 'Venkovní stání', two: '2 místa', one: '1 místo', map: 'Otevřít v Mapách Google', in: 'Vjezd', out: 'Výjezd', gIn: 'Zavolejte obsluze, vrata vám otevře na dálku. Klíč se nepředává.', gOut: 'Uvnitř garáže stiskněte tlačítko pro otevření vrat.', sIn: 'Stání chrání parkovací zábrana. Ovladač k jejímu sklopení dostanete při rezervaci.', sTmpT: 'Dočasný odjezd', sTmp: 'Zábranu zvedněte ovladačem.', sOutT: 'Konečný odjezd', sOut: 'Ovladač předejte osobně obsluze.', bookH: 'Žádost o rezervaci', bookP: 'Žádost se odešle přes WhatsApp. Potvrdíme místo, platba bankovním převodem po potvrzení.', fSpot: 'Místo', fIn: 'Příjezd', fInS: 'po 12:00', fOut: 'Odjezd', fOutS: 'do 12:00', fName: 'Jméno a příjmení', fPlate: 'Registrační značka', sumH: 'Cena', send: 'Odeslat přes WhatsApp', hint: 'Otevře se chat s připraveným textem. Klepněte na Odeslat.', rulesH: 'Pravidla', rOut: 'Odjezd následující den', after: 'po', before: 'do', r1: 'Pokud vozidlo stojí po 12:00 v den odjezdu, automaticky se účtuje další den.', r2: 'Prodloužení si domluvte s obsluhou předem.', r3: 'Při odjezdu napište obsluze na WhatsApp.', penH: 'Porušení pravidel', pen: 'Odtah nebo botička. Pokuta 100 € plus náklady na odtah.', footQ: 'Dotazy a rezervace' },
+  en: { nPlaces: 'Locations', nBook: 'Book', nRules: 'Rules', h1: 'Parking in central Karlovy Vary', lead: 'A 5-minute walk to the springs and central hotels. A garage and an outdoor space, 3 spots in total.', per: 'per day', cta: 'Book now', orWrite: 'or message us on WhatsApp', placesH: 'Where to park', garage: 'Garage', street: 'Outdoor space', two: '2 spots', one: '1 spot', map: 'Open in Google Maps', in: 'Entry', out: 'Exit', gIn: 'Call the operator and the gate is opened remotely. No key is provided.', gOut: 'Press the gate button inside the garage.', sIn: 'A parking barrier guards the space. You get a remote to lower it when you book.', sTmpT: 'Leaving for a while', sTmp: 'Raise the barrier with the remote.', sOutT: 'Final departure', sOut: 'Hand the remote to a member of staff in person.', bookH: 'Request a spot', bookP: 'Your request goes to WhatsApp. We confirm the spot, and you pay by bank transfer after confirmation.', fSpot: 'Spot', fIn: 'Arrival', fInS: 'after 12:00', fOut: 'Departure', fOutS: 'by 12:00', fName: 'Full name', fPlate: 'Registration number', sumH: 'Price', send: 'Send via WhatsApp', hint: 'A chat opens with the text ready. Tap Send.', rulesH: 'Rules', rOut: 'Departure next day', after: 'after', before: 'by', r1: 'If the car is still parked after 12:00 on departure day, another day is charged automatically.', r2: 'Agree any extension with the operator in advance.', r3: 'Message the operator on WhatsApp when you leave.', penH: 'Rule violations', pen: 'Towing or wheel clamp. €100 fine plus towing costs.', footQ: 'Questions and bookings' },
 };
 const nodes = $$('[data-t]');
 T.ru = {};
@@ -317,6 +320,7 @@ function setLang(l, save) {
   document.documentElement.lang = l;
   for (const n of nodes) n.textContent = T[l][n.dataset.t] ?? T.ru[n.dataset.t];
   for (const btn of $$('[data-l]')) btn.setAttribute('aria-pressed', String(btn.dataset.l === l));
+  for (const f of $$('[data-mt]')) f.title = `${T[l][f.dataset.mt] ?? T.ru[f.dataset.mt]} · Google Maps`;
   document.title = X[l].ttl;
   $('meta[name=description]').content = X[l].desc;
   for (const link of $$('[data-wa]')) link.href = wa(X[l].hello);
@@ -333,12 +337,7 @@ function pickLang() {
   const fromUrl = q === 'cz' ? 'cs' : q;
   if (X[fromUrl]) return fromUrl;
   try { const s = localStorage.getItem('kv-lang'); if (X[s]) return s; } catch {}
-  for (const s of navigator.languages ?? [navigator.language ?? '']) {
-    if (/^(cs|sk)/i.test(s)) return 'cs';
-    if (/^(ru|uk|be|kk)/i.test(s)) return 'ru';
-    if (/^en/i.test(s)) return 'en';
-  }
-  return 'en';
+  return 'ru';
 }
 
 const today = prague();
